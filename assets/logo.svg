@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="lg-halo" cx="50%" cy="52%" r="46%">
+      <stop offset="0%" stop-color="#8b9cff" stop-opacity="0.34" />
+      <stop offset="56%" stop-color="#c48cff" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#f57db8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="lg-earOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8898ff" />
+      <stop offset="55%" stop-color="#7c6cf0" />
+      <stop offset="100%" stop-color="#c574ec" />
+    </linearGradient>
+    <linearGradient id="lg-earInner" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#f092d0" />
+      <stop offset="45%" stop-color="#fde8f5" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="lg-head" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8ea2ff" />
+      <stop offset="48%" stop-color="#9e7eff" />
+      <stop offset="85%" stop-color="#d480ee" />
+      <stop offset="100%" stop-color="#f284c0" />
+    </linearGradient>
+    <linearGradient id="lg-tl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#8ba6ff" />
+    </linearGradient>
+    <linearGradient id="lg-tr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdf4ff" />
+      <stop offset="100%" stop-color="#d08eff" />
+    </linearGradient>
+    <linearGradient id="lg-br" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f57db8" />
+      <stop offset="100%" stop-color="#f6ca6e" />
+    </linearGradient>
+    <linearGradient id="lg-bl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9ee8f5" />
+      <stop offset="100%" stop-color="#6e7cf0" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="128" cy="134" r="100" fill="url(#lg-halo)" />
+
+  <!-- Curved ahoge -->
+  <path d="M126 70 C116 48, 128 32, 146 37 C135 42, 134 54, 138 71 Z" fill="url(#lg-earOuter)" stroke="#232145" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Left fluffy cat ear -->
+  <g>
+    <path d="M52 126 C44 90, 48 56, 56 44 C76 52, 98 68, 108 90 Z" fill="url(#lg-earOuter)" stroke="#232145" stroke-width="5" stroke-linejoin="round" />
+    <path d="M62 110 C58 88, 60 68, 64 59 C76 66, 90 78, 96 92 C86 91, 80 96, 77 101 C72 99, 66 104, 62 110 Z" fill="url(#lg-earInner)" />
+  </g>
+
+  <!-- Right fluffy cat ear -->
+  <g>
+    <path d="M204 126 C212 90, 208 56, 200 44 C180 52, 158 68, 148 90 Z" fill="url(#lg-earOuter)" stroke="#232145" stroke-width="5" stroke-linejoin="round" />
+    <path d="M194 110 C198 88, 196 68, 192 59 C180 66, 166 78, 160 92 C170 91, 176 96, 179 101 C184 99, 190 104, 194 110 Z" fill="url(#lg-earInner)" />
+  </g>
+
+  <!-- Celestial cat badge -->
+  <path d="M46 144 C46 100, 82 72, 128 72 C174 72, 210 100, 210 144 C210 184, 176 212, 128 212 C80 212, 46 184, 46 144 Z" fill="url(#lg-head)" stroke="#232145" stroke-width="5" />
+  <path d="M62 145 C62 109, 91 86, 128 86 C165 86, 194 109, 194 145 C194 176, 167 198, 128 198 C89 198, 62 176, 62 145 Z" fill="#171636" fill-opacity="0.92" />
+
+  <!-- Heterochromia jewel accents (sakura-rose left & starlight-gold right) -->
+  <circle cx="88" cy="148" r="10.5" fill="#f57db8" stroke="#ffd6ec" stroke-width="2" />
+  <circle cx="85" cy="144.5" r="3" fill="#ffffff" />
+  <circle cx="168" cy="148" r="10.5" fill="#f6ca6e" stroke="#fff2c8" stroke-width="2" />
+  <circle cx="165" cy="144.5" r="3" fill="#ffffff" />
+
+  <!-- Center prismatic four-pointed crystal star -->
+  <g transform="translate(128 148)">
+    <polygon points="-24,0 0,-46 0,0" fill="url(#lg-tl)" />
+    <polygon points="0,-46 24,0 0,0" fill="url(#lg-tr)" />
+    <polygon points="24,0 0,46 0,0" fill="url(#lg-br)" />
+    <polygon points="0,46 -24,0 0,0" fill="url(#lg-bl)" />
+    <polygon points="0,-46 24,0 0,46 -24,0" fill="none" stroke="#f6d280" stroke-width="3.5" stroke-linejoin="round" />
+    <line x1="0" y1="-46" x2="0" y2="46" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.8" />
+    <line x1="-24" y1="0" x2="24" y2="0" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.8" />
+    <circle cx="0" cy="0" r="4.5" fill="#ffffff" />
+  </g>
+
+  <path d="M36 62 Q38 69 45 71 Q38 73 36 80 Q34 73 27 71 Q34 69 36 62Z" fill="#d496ff" />
+  <path d="M218 66 Q220 73 227 75 Q220 77 218 84 Q216 77 209 75 Q216 73 218 66Z" fill="#f6ca6e" />
+</svg>
