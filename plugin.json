@@ -1,8 +1,8 @@
 {
   "name": "starprism-theme",
   "displayName": "Starprism",
-  "version": "2.2.0",
-  "description": "Starprism (星棱狐影): paired Dark and Light UI themes inspired by periwinkle-to-amethyst-orchid hair, cosmic twilight indigo-violet, pearlescent lavender-white, heterochromia eyes, and four-pointed crystal stars, with 4K UHD anime cat-girl Home and Chat wallpapers.",
+  "version": "2.3.0",
+  "description": "Starprism (星棱狐影): paired Dark and Light UI themes inspired by periwinkle-to-amethyst-orchid hair, cosmic twilight indigo-violet, pearlescent lavender-white, heterochromia eyes, and four-pointed crystal stars, with 4K UHD anime cat-girl Home wallpapers and responsive bottom-right anchored Chat wallpapers.",
   "logo": "assets/logo.svg",
   "author": {
     "name": "Sa3ura",
